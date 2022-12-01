@@ -18,10 +18,10 @@ _BlackRock, Software Developer_, June 2019 - June 2020, Aug 2021 - Feb 2022
 
 Dissertation - Forecasting Recession Inflation Rates Using News Analysis and Recurrent Neural Networks with bi-LSTM - https://github.com/modest2798/final-year-project
 
-News.ai - News.ai analyses the article you're reading and judges its bias based on a number of factors such as language, semantics, sources, author and more - https://github.com/amysen/news.ai
+News.ai - News.ai analyses the article you're reading and judges its bias based on a number of factors such as language, semantics, sources, author and more - [link](https://github.com/amysen/news.ai)
 
-MusicLab - MusicLab will create a melody from songs it's been trained on using Markov chains - https://github.com/pedsm/musicLab
+MusicLab - MusicLab will create a melody from songs it's been trained on using Markov chains - [link](https://github.com/pedsm/musicLab)
 
 # Pictures
 
-Instagram - https://www.instagram.com/camera_poems/
+Instagram - [link](https://www.instagram.com/camera_poems/)
