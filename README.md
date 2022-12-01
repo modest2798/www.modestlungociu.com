@@ -16,7 +16,7 @@ _BlackRock, Software Developer_, June 2019 - June 2020, Aug 2021 - Feb 2022
 
 # Projects
 
-Dissertation - Forecasting Recession Inflation Rates Using News Analysis and Recurrent Neural Networks with bi-LSTM - [link] (https://github.com/modest2798/final-year-project)
+Dissertation - Forecasting Recession Inflation Rates Using News Analysis and Recurrent Neural Networks with bi-LSTM -  ()
 
 News.ai - News.ai analyses the article you're reading and judges its bias based on a number of factors such as language, semantics, sources, author and more - [link](https://github.com/amysen/news.ai)
 
