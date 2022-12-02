@@ -10,9 +10,9 @@ _BlackRock, Software Developer_, June 2019 - June 2020, Aug 2021 - Feb 2022
 
 # Research
 
-*_"A Pedagogical Approach of Machine Learning and Neural Computation" 2020_* - The Bulletin of the Polytechnic Institute of Romania Socio-Humanistic Sciences
+*"A Pedagogical Approach of Machine Learning and Neural Computation" 2020* - The Bulletin of the Polytechnic Institute of Romania Socio-Humanistic Sciences
 
-*_Research Assistant_* at the University of Birmingham working on experimental approaches using Discrete Fourier Transform for course analysis and used for improving the overall structural organisation efficiency
+*Research Assistant* at the University of Birmingham working on experimental approaches using Discrete Fourier Transform for course analysis and used for improving the overall structural organisation efficiency
 
 # Projects
 
