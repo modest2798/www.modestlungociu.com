@@ -1,6 +1,6 @@
 # About me
 
-Currently working in Quantitative Engineering at J.P.Morgan. I enjoy writing code to enable good things, passionate about machine learning, pianist, and chess player. My work so far has been predominantly used in financial modelling for pricing models, quantitative research and trend signalling. I love Schubert and enjoy classical pieces, sometimes I play for charities too. I also like taking pictures when I have time, that is not as often as I would like to.
+Currently working in Quantitative Engineering at J.P.Morgan. I enjoy writing code for helping good causes, passionate about machine learning, pianist, and chess player. My work so far has been predominantly used in financial modelling for pricing models, quantitative research and trend signalling. I love Schubert and enjoy classical pieces, sometimes I play for charities too. I also like taking pictures when I have time, that is not as often as I would like to.
 
 # Work
 
