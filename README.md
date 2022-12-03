@@ -10,13 +10,18 @@ _BlackRock, Software Developer_, June 2019 - June 2020, Aug 2021 - Feb 2022
 
 # Research
 
-*"A Pedagogical Approach of Machine Learning and Neural Computation" 2020* - The Bulletin of the Polytechnic Institute of Romania Socio-Humanistic Sciences
+_"A Pedagogical Approach of Machine Learning and Neural Computation" 2020_ - The Bulletin of the Polytechnic Institute of Romania Socio-Humanistic Sciences
 
-*Research Assistant* at the University of Birmingham working on experimental approaches using Discrete Fourier Transform for course analysis and used for improving the overall structural organisation efficiency
+_Research Assistant_ at the University of Birmingham working on experimental approaches using Discrete Fourier Transform for course analysis and used for improving the overall structural organisation efficiency
 
 # Projects
 
-Dissertation - Forecasting Recession Inflation Rates Using News Analysis and Recurrent Neural Networks with bi-LSTM - https://github.com/modest2798/final-year-project
+Notewise - Project that alongisde with a couple of my friends reached the final stage in the YCombinator selection phase for batch of S20. Wall Calendar solution using Character Recognition and Semantic Analysis aimed at families to plan and organise their schedules
+[demo](/IMG_0582.mp4)
+
+Audiex - Modern solution using wave analysis and frequency modelling to create DJ sets. This projected initially started as a proof of concept was later on acquired by a non disclosed firm [link](https://github.com/tela1505/Audiex) [demo](/IMG_9639.MP4)
+
+Dissertation - Forecasting Recession Inflation Rates Using News Analysis and Recurrent Neural Networks with bi-LSTM - [link](https://github.com/modest2798/final-year-project)
 
 News.ai - News.ai analyses the article you're reading and judges its bias based on a number of factors such as language, semantics, sources, author and more - [link](https://github.com/amysen/news.ai)
 
