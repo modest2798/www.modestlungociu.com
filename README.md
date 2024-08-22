@@ -6,7 +6,7 @@ Currently working in Quantitative Engineering at J.P.Morgan. I enjoy writing cod
 
 _J.P.Morgan, Quantitative Engineering_, Feb 2022 - Present
 
-_BlackRock, Software Developer_, June 2019 - June 2020, Aug 2021 - Feb 2022
+_BlackRock, Quantitative Developer_, June 2019 - June 2020, Aug 2021 - Feb 2022
 
 # Research
 
@@ -15,6 +15,8 @@ _"A Pedagogical Approach of Machine Learning and Neural Computation" 2020_ - The
 _Research Assistant_ at the University of Birmingham working on experimental approaches using Discrete Fourier Transform for course analysis and used for improving the overall structural organisation efficiency
 
 # Projects
+
+GraphDCP - Platform for storing Digital Cinema Packages (DCP) in a secure way
 
 Notewise - Project that alongisde with a couple of my friends reached the final stage in the YCombinator selection phase for batch of S20. Wall Calendar solution using Character Recognition and Semantic Analysis aimed at families to plan and organise their schedules
 [demo](/IMG_0582.mp4)
