@@ -25,9 +25,9 @@ Audiex - Modern solution using wave analysis and frequency modelling to create D
 
 Dissertation - Forecasting Recession Inflation Rates Using News Analysis and Recurrent Neural Networks with bi-LSTM - [link](https://github.com/modest2798/final-year-project)
 
-News.ai - News.ai analyses the article you're reading and judges its bias based on a number of factors such as language, semantics, sources, author and more - [link](https://github.com/amysen/news.ai)
+News.ai - News.ai analyses the article you're reading and judges its bias based on a number of factors such as language, semantics, sources, author and more
 
-MusicLab - MusicLab will create a melody from songs it's been trained on using Markov chains - [link](https://github.com/pedsm/musicLab)
+MusicLab - MusicLab will create a melody from songs it's been trained on using Markov chains 
 
 # Pictures
 
