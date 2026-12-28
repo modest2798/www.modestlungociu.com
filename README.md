@@ -1,34 +1,23 @@
-# About me
+# www.modestlungociu.com
 
-Currently working in Quantitative Research at J.P.Morgan. I enjoy writing code for helping good causes, passionate about machine learning, pianist, and chess player. My work so far has been predominantly used in financial modelling for pricing models, quantitative research and trend signalling. I love Schubert and enjoy classical pieces, sometimes I play for charities too. I also like taking pictures when I have time, that is not as often as I would like to.
+Static personal site for Modest Lungociu. GitHub Pages can serve it from the repository root through `index.html`.
 
-# Work
+The custom domain remains `www.modestlungociu.com` in `CNAME`. This repository does not change GitHub Pages or DNS settings.
 
-_J.P.Morgan, Quantitative Research_, Feb 2022 - Present
+## Pages
 
-_BlackRock, Quantitative Developer_, June 2019 - June 2020, Aug 2021 - Feb 2022
+- `index.html` — about, work, and education
+- `research.html` — publication and current research
+- `film.html` — film and photography
+- `writing.html` — writing
+- `projects.html` — existing projects and the two demo videos
 
-# Research
+## Adding work later
 
-_"A Pedagogical Approach of Machine Learning and Neural Computation" 2020_ - The Bulletin of the Polytechnic Institute of Romania Socio-Humanistic Sciences
+Photographs, films, and writing have not been supplied yet. Those pages show an empty state on purpose.
 
-_Research Assistant_ at the University of Birmingham working on experimental approaches using Discrete Fourier Transform for course analysis and used for improving the overall structural organisation efficiency
+- Photographs: put files in `photos/`, then add figures on `film.html` and remove the empty note.
+- Films: put files in `film/`, then add them on `film.html`.
+- Writing: add a page for each piece in `writing/`, then list the pieces on `writing.html` and remove the empty note.
 
-# Projects
-
-GraphDCP - Platform for storing Digital Cinema Packages (DCP) in a secure way
-
-Notewise - Project that alongisde with a couple of my friends reached the final stage in the YCombinator selection phase for batch of S20. Wall Calendar solution using Character Recognition and Semantic Analysis aimed at families to plan and organise their schedules
-[demo](/IMG_0582.mp4)
-
-Audiex - Modern solution using wave analysis and frequency modelling to create DJ sets. This projected initially started as a proof of concept was later on acquired by a non disclosed firm [link](https://github.com/tela1505/Audiex) [demo](/IMG_9639.MP4)
-
-Dissertation - Forecasting Recession Inflation Rates Using News Analysis and Recurrent Neural Networks with bi-LSTM - [link](https://github.com/modest2798/final-year-project)
-
-News.ai - News.ai analyses the article you're reading and judges its bias based on a number of factors such as language, semantics, sources, author and more
-
-MusicLab - MusicLab will create a melody from songs it's been trained on using Markov chains 
-
-# Pictures
-
-Instagram - [link](https://www.instagram.com/camera_poems/)
+The project demo videos stay at the repository root: `IMG_0582.mp4` (Notewise) and `IMG_9639.MP4` (Audiex).
