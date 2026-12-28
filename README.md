@@ -1,6 +1,6 @@
 # www.modestlungociu.com
 
-Static personal site for Modest Lungociu. GitHub Pages can serve it from the repository root through `index.html`.
+Static personal site for Modest-Constantine Lungociu. GitHub Pages can serve it from the repository root through `index.html`.
 
 The custom domain remains `www.modestlungociu.com` in `CNAME`. This repository does not change GitHub Pages or DNS settings.
 
