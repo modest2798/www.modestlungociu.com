@@ -193,6 +193,10 @@ p {
   border-bottom: 1px solid var(--ghost);
 }
 
+.papers li {
+  overflow-wrap: anywhere;
+}
+
 .role {
   margin: 0;
   font-weight: 700;
